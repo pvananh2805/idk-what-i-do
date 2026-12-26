@@ -1,0 +1,8 @@
+{
+  "name": "Football AI Lab 2D",
+  "description": "Offline top-down 2D football simulation engine with hierarchical centralized team AI, formation intelligence, debugging overlays, match replay, and local parallel PPO training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

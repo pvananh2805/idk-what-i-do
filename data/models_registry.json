@@ -1,0 +1,113 @@
+[
+  {
+    "id": "ppo-5v5-256s-5378",
+    "name": "PPO 5v5 Final (256 steps)",
+    "mode": "5v5",
+    "architecture": "MLP-74-64-64-6",
+    "totalSteps": 256,
+    "createdAt": "2026-12-26T03:44:45.381Z",
+    "sizeBytes": 193643,
+    "stage": 4,
+    "isBaseline": false,
+    "latestEval": {
+      "evaluatedAt": "2026-12-26T03:44:45.378Z",
+      "opponent": "Scripted Tactical Baseline",
+      "matches": 2,
+      "wins": 0,
+      "draws": 1,
+      "losses": 1,
+      "winRate": 0,
+      "drawRate": 50,
+      "lossRate": 50,
+      "goalsScored": 2,
+      "goalsConceded": 3,
+      "goalDifference": -1,
+      "avgPassCompletionPct": 0
+    },
+    "evalHistory": [
+      {
+        "evaluatedAt": "2026-12-26T03:44:45.378Z",
+        "opponent": "Scripted Tactical Baseline",
+        "matches": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "winRate": 0,
+        "drawRate": 50,
+        "lossRate": 50,
+        "goalsScored": 2,
+        "goalsConceded": 3,
+        "goalDifference": -1,
+        "avgPassCompletionPct": 0
+      }
+    ],
+    "displayLabel": "PPO 5v5 Final (256 steps)",
+    "status": "evaluated",
+    "runId": null,
+    "version": 1
+  },
+  {
+    "id": "ppo-5v5-256s-5223",
+    "name": "PPO 5v5 (256 steps)",
+    "mode": "5v5",
+    "architecture": "MLP-74-64-64-6",
+    "totalSteps": 256,
+    "createdAt": "2026-12-26T03:44:45.243Z",
+    "sizeBytes": 193643,
+    "stage": 4,
+    "isBaseline": false,
+    "latestEval": {
+      "evaluatedAt": "2026-12-26T03:44:45.223Z",
+      "opponent": "Scripted Tactical Baseline",
+      "matches": 2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "winRate": 0,
+      "drawRate": 0,
+      "lossRate": 100,
+      "goalsScored": 0,
+      "goalsConceded": 4,
+      "goalDifference": -4,
+      "avgPassCompletionPct": 0
+    },
+    "evalHistory": [
+      {
+        "evaluatedAt": "2026-12-26T03:44:45.223Z",
+        "opponent": "Scripted Tactical Baseline",
+        "matches": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "winRate": 0,
+        "drawRate": 0,
+        "lossRate": 100,
+        "goalsScored": 0,
+        "goalsConceded": 4,
+        "goalDifference": -4,
+        "avgPassCompletionPct": 0
+      }
+    ],
+    "displayLabel": "PPO 5v5 (256 steps)",
+    "status": "evaluated",
+    "runId": null,
+    "version": 1
+  },
+  {
+    "id": "scripted-baseline-v2",
+    "name": "Scripted Tactical Baseline",
+    "mode": "5v5",
+    "architecture": "Hierarchical Rule Engine (Layer A+B+C)",
+    "totalSteps": 0,
+    "createdAt": "2026-12-26T03:44:33.820Z",
+    "sizeBytes": 0,
+    "stage": 0,
+    "isBaseline": true,
+    "latestEval": null,
+    "evalHistory": [],
+    "displayLabel": "Scripted Tactical Baseline",
+    "status": "trained",
+    "runId": null,
+    "version": 1
+  }
+]

@@ -1,0 +1,1090 @@
+{
+  "competitionName": "AI Premier Football League",
+  "season": 1,
+  "mode": "11v11",
+  "format": "single",
+  "currentRound": 6,
+  "totalRounds": 7,
+  "clubs": [
+    {
+      "id": "atlas-ai",
+      "name": "Atlas FC",
+      "shortName": "ATL",
+      "color": "#2563EB",
+      "formation": "4-3-3",
+      "tacticalPreset": "possession",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 0,
+      "drawn": 5,
+      "lost": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDiff": 0,
+      "points": 5,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "elo": 1200,
+      "cleanSheets": 5,
+      "shotsFor": 20,
+      "shotsAgainst": 4,
+      "avgPossession": 50,
+      "passCompletionPct": 75
+    },
+    {
+      "id": "nova-utd",
+      "name": "Nova United",
+      "shortName": "NOV",
+      "color": "#DC2626",
+      "formation": "4-2-3-1",
+      "tacticalPreset": "high_press",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 0,
+      "drawn": 3,
+      "lost": 2,
+      "goalsFor": 0,
+      "goalsAgainst": 2,
+      "goalDiff": -2,
+      "points": 3,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "D"
+      ],
+      "elo": 1173,
+      "cleanSheets": 3,
+      "shotsFor": 9,
+      "shotsAgainst": 21,
+      "avgPossession": 51,
+      "passCompletionPct": 72
+    },
+    {
+      "id": "vertex-city",
+      "name": "Vertex City",
+      "shortName": "VTX",
+      "color": "#0891B2",
+      "formation": "3-4-3",
+      "tacticalPreset": "direct_play",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 1,
+      "drawn": 3,
+      "lost": 1,
+      "goalsFor": 1,
+      "goalsAgainst": 1,
+      "goalDiff": 0,
+      "points": 6,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "elo": 1200,
+      "cleanSheets": 4,
+      "shotsFor": 19,
+      "shotsAgainst": 17,
+      "avgPossession": 42,
+      "passCompletionPct": 71
+    },
+    {
+      "id": "apex-sc",
+      "name": "Apex SC",
+      "shortName": "APX",
+      "color": "#16A34A",
+      "formation": "5-3-2",
+      "tacticalPreset": "counter_attack",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 1,
+      "drawn": 4,
+      "lost": 0,
+      "goalsFor": 1,
+      "goalsAgainst": 0,
+      "goalDiff": 1,
+      "points": 7,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "D"
+      ],
+      "elo": 1214,
+      "cleanSheets": 5,
+      "shotsFor": 7,
+      "shotsAgainst": 15,
+      "avgPossession": 47,
+      "passCompletionPct": 73
+    },
+    {
+      "id": "helix-athletic",
+      "name": "Helix Athletic",
+      "shortName": "HLX",
+      "color": "#7C3AED",
+      "formation": "3-5-2",
+      "tacticalPreset": "balanced",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 1,
+      "drawn": 4,
+      "lost": 0,
+      "goalsFor": 1,
+      "goalsAgainst": 0,
+      "goalDiff": 1,
+      "points": 7,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "elo": 1214,
+      "cleanSheets": 5,
+      "shotsFor": 16,
+      "shotsAgainst": 5,
+      "avgPossession": 52,
+      "passCompletionPct": 78
+    },
+    {
+      "id": "pulse-dynamo",
+      "name": "Pulse Dynamo",
+      "shortName": "PLS",
+      "color": "#EA580C",
+      "formation": "4-4-2",
+      "tacticalPreset": "high_press",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 1,
+      "drawn": 4,
+      "lost": 0,
+      "goalsFor": 1,
+      "goalsAgainst": 0,
+      "goalDiff": 1,
+      "points": 7,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "W"
+      ],
+      "elo": 1213,
+      "cleanSheets": 5,
+      "shotsFor": 17,
+      "shotsAgainst": 24,
+      "avgPossession": 53,
+      "passCompletionPct": 77
+    },
+    {
+      "id": "vector-rov",
+      "name": "Vector Rovers",
+      "shortName": "VEC",
+      "color": "#4F46E5",
+      "formation": "4-1-4-1",
+      "tacticalPreset": "low_block",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 0,
+      "drawn": 5,
+      "lost": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDiff": 0,
+      "points": 5,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "elo": 1200,
+      "cleanSheets": 5,
+      "shotsFor": 0,
+      "shotsAgainst": 9,
+      "avgPossession": 61,
+      "passCompletionPct": 82
+    },
+    {
+      "id": "orbit-town",
+      "name": "Orbit Town",
+      "shortName": "ORB",
+      "color": "#0D9488",
+      "formation": "4-3-3",
+      "tacticalPreset": "counter_attack",
+      "controller": "scripted",
+      "modelId": null,
+      "isCustom": false,
+      "played": 5,
+      "won": 0,
+      "drawn": 4,
+      "lost": 1,
+      "goalsFor": 0,
+      "goalsAgainst": 1,
+      "goalDiff": -1,
+      "points": 4,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "D",
+        "D"
+      ],
+      "elo": 1186,
+      "cleanSheets": 4,
+      "shotsFor": 20,
+      "shotsAgainst": 13,
+      "avgPossession": 44,
+      "passCompletionPct": 75
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "s1-r1-atlas-ai-v-orbit-town",
+      "round": 1,
+      "homeId": "atlas-ai",
+      "awayId": "orbit-town",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10107,
+      "statsSummary": {
+        "shots": [
+          6,
+          1
+        ],
+        "possession": [
+          56,
+          44
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          84,
+          66
+        ],
+        "xG": [
+          2.85,
+          0.48
+        ]
+      }
+    },
+    {
+      "id": "s1-r1-nova-utd-v-vector-rov",
+      "round": 1,
+      "homeId": "nova-utd",
+      "awayId": "vector-rov",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10120,
+      "statsSummary": {
+        "shots": [
+          1,
+          0
+        ],
+        "possession": [
+          34,
+          66
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          61,
+          79
+        ],
+        "xG": [
+          0.36,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s1-r1-vertex-city-v-pulse-dynamo",
+      "round": 1,
+      "homeId": "vertex-city",
+      "awayId": "pulse-dynamo",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "seed": 10133,
+      "statsSummary": {
+        "shots": [
+          3,
+          9
+        ],
+        "possession": [
+          42,
+          58
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          68,
+          77
+        ],
+        "xG": [
+          1.13,
+          3.53
+        ]
+      }
+    },
+    {
+      "id": "s1-r1-apex-sc-v-helix-athletic",
+      "round": 1,
+      "homeId": "apex-sc",
+      "awayId": "helix-athletic",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10146,
+      "statsSummary": {
+        "shots": [
+          0,
+          3
+        ],
+        "possession": [
+          42,
+          58
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          67,
+          78
+        ],
+        "xG": [
+          0,
+          1.31
+        ]
+      }
+    },
+    {
+      "id": "s1-r2-vector-rov-v-atlas-ai",
+      "round": 2,
+      "homeId": "vector-rov",
+      "awayId": "atlas-ai",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10207,
+      "statsSummary": {
+        "shots": [
+          0,
+          0
+        ],
+        "possession": [
+          54,
+          46
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          73,
+          66
+        ],
+        "xG": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s1-r2-orbit-town-v-pulse-dynamo",
+      "round": 2,
+      "homeId": "orbit-town",
+      "awayId": "pulse-dynamo",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10220,
+      "statsSummary": {
+        "shots": [
+          10,
+          1
+        ],
+        "possession": [
+          48,
+          52
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          79,
+          72
+        ],
+        "xG": [
+          4.62,
+          0.57
+        ]
+      }
+    },
+    {
+      "id": "s1-r2-nova-utd-v-helix-athletic",
+      "round": 2,
+      "homeId": "nova-utd",
+      "awayId": "helix-athletic",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "seed": 10233,
+      "statsSummary": {
+        "shots": [
+          0,
+          9
+        ],
+        "possession": [
+          52,
+          48
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          64,
+          64
+        ],
+        "xG": [
+          0,
+          4.52
+        ]
+      }
+    },
+    {
+      "id": "s1-r2-vertex-city-v-apex-sc",
+      "round": 2,
+      "homeId": "vertex-city",
+      "awayId": "apex-sc",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10246,
+      "statsSummary": {
+        "shots": [
+          5,
+          4
+        ],
+        "possession": [
+          48,
+          52
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          73,
+          74
+        ],
+        "xG": [
+          2.13,
+          1.74
+        ]
+      }
+    },
+    {
+      "id": "s1-r3-atlas-ai-v-pulse-dynamo",
+      "round": 3,
+      "homeId": "atlas-ai",
+      "awayId": "pulse-dynamo",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10307,
+      "statsSummary": {
+        "shots": [
+          9,
+          1
+        ],
+        "possession": [
+          53,
+          47
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          81,
+          72
+        ],
+        "xG": [
+          5.77,
+          0.53
+        ]
+      }
+    },
+    {
+      "id": "s1-r3-vector-rov-v-helix-athletic",
+      "round": 3,
+      "homeId": "vector-rov",
+      "awayId": "helix-athletic",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10320,
+      "statsSummary": {
+        "shots": [
+          0,
+          1
+        ],
+        "possession": [
+          58,
+          42
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          89,
+          86
+        ],
+        "xG": [
+          0,
+          0.49
+        ]
+      }
+    },
+    {
+      "id": "s1-r3-orbit-town-v-apex-sc",
+      "round": 3,
+      "homeId": "orbit-town",
+      "awayId": "apex-sc",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "seed": 10333,
+      "statsSummary": {
+        "shots": [
+          4,
+          3
+        ],
+        "possession": [
+          47,
+          53
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          78,
+          83
+        ],
+        "xG": [
+          1.44,
+          1.07
+        ]
+      }
+    },
+    {
+      "id": "s1-r3-nova-utd-v-vertex-city",
+      "round": 3,
+      "homeId": "nova-utd",
+      "awayId": "vertex-city",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "seed": 10346,
+      "statsSummary": {
+        "shots": [
+          3,
+          3
+        ],
+        "possession": [
+          61,
+          39
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          77,
+          69
+        ],
+        "xG": [
+          1.16,
+          1.12
+        ]
+      }
+    },
+    {
+      "id": "s1-r4-helix-athletic-v-atlas-ai",
+      "round": 4,
+      "homeId": "helix-athletic",
+      "awayId": "atlas-ai",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10407,
+      "statsSummary": {
+        "shots": [
+          2,
+          4
+        ],
+        "possession": [
+          55,
+          45
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          80,
+          79
+        ],
+        "xG": [
+          0.76,
+          1.75
+        ]
+      }
+    },
+    {
+      "id": "s1-r4-pulse-dynamo-v-apex-sc",
+      "round": 4,
+      "homeId": "pulse-dynamo",
+      "awayId": "apex-sc",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10420,
+      "statsSummary": {
+        "shots": [
+          2,
+          0
+        ],
+        "possession": [
+          64,
+          36
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          86,
+          74
+        ],
+        "xG": [
+          0.79,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s1-r4-vector-rov-v-vertex-city",
+      "round": 4,
+      "homeId": "vector-rov",
+      "awayId": "vertex-city",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10433,
+      "statsSummary": {
+        "shots": [
+          0,
+          7
+        ],
+        "possession": [
+          62,
+          38
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          82,
+          77
+        ],
+        "xG": [
+          0,
+          3.72
+        ]
+      }
+    },
+    {
+      "id": "s1-r4-orbit-town-v-nova-utd",
+      "round": 4,
+      "homeId": "orbit-town",
+      "awayId": "nova-utd",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10446,
+      "statsSummary": {
+        "shots": [
+          5,
+          3
+        ],
+        "possession": [
+          46,
+          54
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          77,
+          77
+        ],
+        "xG": [
+          1.98,
+          1.07
+        ]
+      }
+    },
+    {
+      "id": "s1-r5-atlas-ai-v-apex-sc",
+      "round": 5,
+      "homeId": "atlas-ai",
+      "awayId": "apex-sc",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10507,
+      "statsSummary": {
+        "shots": [
+          1,
+          0
+        ],
+        "possession": [
+          49,
+          51
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          61,
+          67
+        ],
+        "xG": [
+          0.47,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s1-r5-helix-athletic-v-vertex-city",
+      "round": 5,
+      "homeId": "helix-athletic",
+      "awayId": "vertex-city",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10520,
+      "statsSummary": {
+        "shots": [
+          1,
+          1
+        ],
+        "possession": [
+          58,
+          42
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          80,
+          66
+        ],
+        "xG": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "id": "s1-r5-pulse-dynamo-v-nova-utd",
+      "round": 5,
+      "homeId": "pulse-dynamo",
+      "awayId": "nova-utd",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10533,
+      "statsSummary": {
+        "shots": [
+          4,
+          2
+        ],
+        "possession": [
+          47,
+          53
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          78,
+          79
+        ],
+        "xG": [
+          1.91,
+          0.86
+        ]
+      }
+    },
+    {
+      "id": "s1-r5-vector-rov-v-orbit-town",
+      "round": 5,
+      "homeId": "vector-rov",
+      "awayId": "orbit-town",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "seed": 10546,
+      "statsSummary": {
+        "shots": [
+          0,
+          0
+        ],
+        "possession": [
+          63,
+          37
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "redCards": [
+          0,
+          0
+        ],
+        "varChecks": 0,
+        "passAccuracy": [
+          84,
+          73
+        ],
+        "xG": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s1-r6-vertex-city-v-atlas-ai",
+      "round": 6,
+      "homeId": "vertex-city",
+      "awayId": "atlas-ai",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10607
+    },
+    {
+      "id": "s1-r6-apex-sc-v-nova-utd",
+      "round": 6,
+      "homeId": "apex-sc",
+      "awayId": "nova-utd",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10620
+    },
+    {
+      "id": "s1-r6-helix-athletic-v-orbit-town",
+      "round": 6,
+      "homeId": "helix-athletic",
+      "awayId": "orbit-town",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10633
+    },
+    {
+      "id": "s1-r6-pulse-dynamo-v-vector-rov",
+      "round": 6,
+      "homeId": "pulse-dynamo",
+      "awayId": "vector-rov",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10646
+    },
+    {
+      "id": "s1-r7-atlas-ai-v-nova-utd",
+      "round": 7,
+      "homeId": "atlas-ai",
+      "awayId": "nova-utd",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10707
+    },
+    {
+      "id": "s1-r7-vertex-city-v-orbit-town",
+      "round": 7,
+      "homeId": "vertex-city",
+      "awayId": "orbit-town",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10720
+    },
+    {
+      "id": "s1-r7-apex-sc-v-vector-rov",
+      "round": 7,
+      "homeId": "apex-sc",
+      "awayId": "vector-rov",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10733
+    },
+    {
+      "id": "s1-r7-helix-athletic-v-pulse-dynamo",
+      "round": 7,
+      "homeId": "helix-athletic",
+      "awayId": "pulse-dynamo",
+      "played": false,
+      "homeGoals": null,
+      "awayGoals": null,
+      "seed": 10746
+    }
+  ],
+  "seasonsHistory": [],
+  "lastUpdated": "2026-12-26T13:31:53.201Z"
+}
